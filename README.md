@@ -2,7 +2,7 @@
 
 Aplikasi web interaktif untuk mensimulasikan **DFA**, **NFA**, dan **ε-NFA** secara visual, satu simbol demi satu simbol. Proyek ini adalah clone dari [FSM Simulator](https://ivanzuzak.info/noam/webapps/fsm_simulator/) karya Ivan Zuzak dan Vedrana Jankovic, dibuat sebagai tugas project mata kuliah **Teori Bahasa dan Otomata**.
 
-**Demo online:** _tambahkan link GitHub Pages / Vercel / Netlify di sini_
+**Demo online:** _https://fsm-simulator-rosy.vercel.app/_
 
 ![Tampilan desktop](docs/web-1.png)
 
@@ -103,20 +103,6 @@ python3 -m http.server 8080
 ```
 
 Font **Poppins** dan **JetBrains Mono** dimuat dari Google Fonts, jadi perlu koneksi internet. Tanpa koneksi, aplikasi memakai font bawaan sistem dan tetap berfungsi.
-
-## Deploy
-
-**GitHub Pages**
-
-1. Unggah semua file proyek ke repositori GitHub.
-2. Buka **Settings → Pages**, pilih **Source: Deploy from a branch**, lalu pilih branch `main` dan folder `/ (root)`.
-3. Setelah satu atau dua menit, situs tersedia di `https://<username>.github.io/<nama-repo>/`.
-
-**Netlify / Vercel:** hubungkan repositori, atau seret folder proyek. Tidak ada build command, dan direktori publiknya adalah root.
-
-## Teknologi
-
-HTML, CSS, dan JavaScript murni tanpa framework atau library. Diagram digambar langsung dengan SVG.
 
 ## Kredit
 
