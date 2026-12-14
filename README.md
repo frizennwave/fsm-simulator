@@ -5,7 +5,7 @@ Aplikasi web interaktif untuk mensimulasikan **DFA**, **NFA**, **ε-NFA**, **PDA
 **Demo online:** _https://fsm-simulator-rosy.vercel.app/_
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Tampilan desktop" width="70%">
+  <img src="./docs/demo.gif" alt="Demo Aplikasi" width="100%">
 </p>
 
 ## Fitur
