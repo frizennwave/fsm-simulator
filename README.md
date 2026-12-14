@@ -5,7 +5,7 @@ Aplikasi web interaktif untuk mensimulasikan **DFA**, **NFA**, **ε-NFA**, **PDA
 **Demo online:** _https://fsm-simulator-rosy.vercel.app/_
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Tampilan desktop">
+  <img src="./docs/demo.gif" alt="Tampilan desktop" width="100%">
 </p>
 
 ## Fitur
@@ -26,15 +26,15 @@ Aplikasi web interaktif untuk mensimulasikan **DFA**, **NFA**, **ε-NFA**, **PDA
 - **Turing Machine**: pita dua arah dengan kepala baca yang disorot, berhenti saat mencapai state akhir atau tidak ada transisi, dengan batas 2000 langkah untuk mencegah loop tak hingga.
 - **Responsif**: nyaman dipakai di desktop, tablet, dan HP. Mode terang dan gelap mengikuti pengaturan perangkat.
 
-Desktop
+### Desktop
 
-<img src="docs/web-1.png" alt="Tampilan desktop saat simulasi" width="560">
-<img src="docs/web-2.png" alt="Tampilan desktop saat simulasi" width="560">
+<img src="docs/web-1.png" alt="Tampilan desktop saat simulasi" width="100%">
+<img src="docs/web-2.png" alt="Tampilan desktop saat simulasi" width="100%">
 
 
-Mobile
+### Mobile
 
-<img src="docs/mobile.png" alt="Tampilan mobile" width="240">
+<img src="docs/mobile.png" alt="Tampilan mobile" width="360">
 
 ## Format definisi mesin
 
